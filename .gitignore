@@ -1,0 +1,25 @@
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Java & Maven
+target/
+*.class
+*.jar
+*.war
+
+# Node & UI
+node_modules/
+dist/
+build/
+.next/
+
+# Environment & Logs
+*.log
+.env
+.env.local
